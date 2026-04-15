@@ -1,9 +1,11 @@
 class Settings:
-    """A class to store all settings for game"""
+    """Store all game settings."""
 
     def __init__(self):
-        """Initializer the games settings"""
-
+        # Screen
         self.screen_width = 1200
         self.screen_height = 800
-        self.bg_color = (230, 230, 230)
+        self.bg_color = (30, 30, 30)   # Dark theme 🔥
+
+        # Ship
+        self.ship_speed = 2.5
